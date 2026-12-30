@@ -1,0 +1,64 @@
+{
+  "players": 90189,
+  "max_rounds": 49854,
+  "rounds_p999": 1073.6240000000107,
+  "n_control": 44700,
+  "n_treatment": 45489,
+  "srm_chi2": 6.9,
+  "srm_p": 0.0086,
+  "mde_retention_7_pp": 0.73,
+  "n_needed_1pp": 23684,
+  "guardrail_rounds": {
+    "mean_control": 51.03,
+    "mean_treatment": 50.94,
+    "diff": -0.1,
+    "ci": [
+      -1.34,
+      1.14
+    ],
+    "mann_whitney_p": 0.0502
+  },
+  "decision": "Keep the gate at level 30: gate_40 significantly lowers day-7 retention.",
+  "tests": {
+    "retention_7": {
+      "control": 0.190201,
+      "treatment": 0.182,
+      "diff_pp": -0.82013,
+      "rel_lift": -0.043119,
+      "z": -3.164359,
+      "p": 0.001554,
+      "ci_pp": [
+        -1.3282,
+        -0.3121
+      ],
+      "p_holm": 0.003108,
+      "boot_ci_pp": [
+        -1.3356,
+        -0.3111
+      ],
+      "prob_treatment_worse": 0.9992,
+      "prob_control_better": 0.999265,
+      "expected_loss_pp": 0.819269
+    },
+    "retention_1": {
+      "control": 0.448188,
+      "treatment": 0.442283,
+      "diff_pp": -0.590517,
+      "rel_lift": -0.013176,
+      "z": -1.784086,
+      "p": 0.07441,
+      "ci_pp": [
+        -1.2392,
+        0.0582
+      ],
+      "p_holm": 0.07441,
+      "boot_ci_pp": [
+        -1.25,
+        0.0653
+      ],
+      "prob_treatment_worse": 0.9628,
+      "prob_control_better": 0.96263,
+      "expected_loss_pp": 0.594403
+    }
+  }
+}
